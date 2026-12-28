@@ -16,4 +16,4 @@ jobs:
         run: |
           mkdir folder-example
           touch folder-example/file.txt
-          ls
+          ls -la
