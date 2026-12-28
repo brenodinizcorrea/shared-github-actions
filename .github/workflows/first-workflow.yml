@@ -12,3 +12,8 @@ jobs:
         run: |
           echo 'One'
           echo 'Two'
+      - name: Create Folder and File
+        run: |
+          mkdir folder-example
+          touch file.txt
+          ls
