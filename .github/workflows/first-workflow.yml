@@ -12,3 +12,16 @@ jobs:
         run: |
           echo 'One'
           echo 'Two'
+      - name: Create Folder and File
+        run: |
+          mkdir folder-example
+          touch folder-example/file.txt
+          ls -la
+      - name: Write Content
+        run: |
+          echo "Executed at $(date -u)" >> folder-example/file.txt
+          echo "Branch (GITHUB_HEAD_REF) $GITHUB_HEAD_REF" >> folder-example/file.txt
+          echo "Branch (GITHUB_REF_NAME) $GITHUB_REF_NAME" >> folder-example/file.txt
+          echo "Runner $RUNNER_OS" >> folder-example/file.txt
+      - name: Read File Content
+        run: cat folder-example/file.txt
